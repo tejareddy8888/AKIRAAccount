@@ -11,10 +11,10 @@ Master index tracking all tickets, their status, dependencies, and the overall b
 
 | Ticket | Title | Phase | Status | Dependencies |
 |--------|-------|-------|--------|--------------|
-| TICKET-001 | Initialize Foundry Project | 1 | TODO | — |
-| TICKET-002 | Minimal AkiraAccount with ECDSA | 1 | TODO | 001 |
-| TICKET-003 | AkiraAccountFactory (CREATE2) | 1 | TODO | 002 |
-| TICKET-004 | E2E: UserOp → handleOps → ETH Transfer | 1 | TODO | 003, 024, 025 |
+| TICKET-001 | Initialize Foundry Project | 1 | DONE | — |
+| TICKET-002 | Minimal AkiraAccount with ECDSA | 1 | DONE | 001 |
+| TICKET-003 | AkiraAccountFactory (CREATE2) | 1 | DONE | 002 |
+| TICKET-004 | E2E: UserOp → handleOps → ETH Transfer | 1 | DONE | 003, 024, 025 |
 | TICKET-005 | Singleton Implementation + initialize | 2 | TODO | 004 |
 | TICKET-006 | EIP-7702 Delegation + executeBatch | 2 | TODO | 005 |
 | TICKET-007 | EOA Sovereignty Test | 2 | TODO | 006 |
@@ -34,8 +34,8 @@ Master index tracking all tickets, their status, dependencies, and the overall b
 | TICKET-021 | Social Recovery E2E Test | 7 | TODO | 020, 012 |
 | TICKET-022 | EIP-7702 Revocation Function | 8 | TODO | 007 |
 | TICKET-023 | Escape Hatch E2E Test | 8 | TODO | 022 |
-| TICKET-024 | UserOpHelper Test Utility | Cross | TODO | 001 |
-| TICKET-025 | TestBase Abstract Contract | Cross | TODO | 001 |
+| TICKET-024 | UserOpHelper Test Utility | Cross | DONE | 001 |
+| TICKET-025 | TestBase Abstract Contract | Cross | DONE | 001 |
 | TICKET-026 | Executor Module Infrastructure | 3 | TODO | 009 |
 | TICKET-027 | Gas Benchmarks | Cross | TODO | 018 |
 
